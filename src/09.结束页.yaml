@@ -1,0 +1,15 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 结束
+  
+  背景颜色: 白
+
+  内容:
+    
+    - 图片:
+        https://static.cleword.cn/uploads/5d4746d7/6tkOx9tOYv8vBP5hv9ZHH.webp.gif  
+  
+    
+    
+

@@ -1,0 +1,35 @@
+$schema: Dialog
+
+对话:
+  标题: 成功案例展示
+  
+  
+      
+  人物列表:
+    - 姓名: 维卡比
+      地址: https://static.cleword.cn/images/l1d0omX4VQfXrkcPL40qy.png
+
+    - 姓名: 维拉拉
+      方向: right
+      地址: https://static.cleword.cn/uploads/5d4746d7/-hV2vZwX8MSol2VHny0lb.png
+  
+  内容:
+  
+         
+    - 发言:
+        谁: 维卡比
+        说:
+        - |
+          #### 解决策略——维格列的神奇关联和神奇引用
+          
+    
+    - 视频:
+        地址: https://static.cleword.cn/uploads/5d4746d7/83oUCyLj3IS9_JnruuSfi.mp4
+        align: 居中
+     
+    
+        
+    - 旁白: 成功案例展示
+      
+    
+    

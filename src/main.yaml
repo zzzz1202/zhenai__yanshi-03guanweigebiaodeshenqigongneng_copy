@@ -1,0 +1,24 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 3.减少人力重复，大幅降低失误
+  
+  背景颜色: 白 
+
+  内容:
+  
+    - 图文:
+        图片: https://static.cleword.cn/uploads/5d4746d7/IPQFA5w9-yrW39E9mhLFJ.webp.gif
+        文本: | 
+              ## 欢迎进入维格表新手营！
+  
+
+    - 图片:       
+        https://static.cleword.cn/uploads/5d4746d7/Q4BPK6GGM428qsEGZAts_.webp.png
+    - 跳转: 0.故事背景
+
+## v2.1 changlog 2021-10-16 李永婷
+# 有一些句子没有标点符号，添加标点
+# 调整图片、视频位置居中，图片大小为7，添加部分旁白
+# 修改部分表述问题
+# 修正部分语法错误（无法跳转）
